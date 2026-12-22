@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Backend Devs Directory</title>
+  <meta name="description" content="Find backend developers by country, ranked by public GitHub activity.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='4' fill='%23146c43'/><path d='M4 5l3 3-3 3M8 11h4' stroke='white' stroke-width='1.6' fill='none'/></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>Backend Devs Directory</h1>
+      <p>Backend developers by country, ranked by public GitHub activity.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <form id="filters">
+      <label class="search">Search
+        <input type="search" id="search" placeholder="Name or login" autocomplete="off">
+      </label>
+      <label>Country <select id="country"><option value="">All</option></select></label>
+      <label>City <select id="city"><option value="">All</option></select></label>
+      <label>Language <select id="language"><option value="">All</option></select></label>
+      <label>Framework <select id="framework"><option value="">All</option></select></label>
+      <label>Sort by
+        <select id="sort">
+          <option value="score">Score</option>
+          <option value="contributions">Contributions</option>
+        </select>
+      </label>
+      <fieldset>
+        <legend>Backend confidence</legend>
+        <label><input type="checkbox" id="high" checked><span>High</span></label>
+        <label><input type="checkbox" id="medium"><span>Medium</span></label>
+      </fieldset>
+    </form>
+
+    <p id="count" role="status">Loading…</p>
+    <ol id="list"></ol>
+    <button type="button" id="more" hidden>Show more</button>
+    <noscript>This page needs JavaScript to show the list.</noscript>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>Data is public GitHub activity. Scores are not a judgement of skill.</p>
+      <p>
+        <a href="https://github.com/TunSopheak/backend-devs-directory/issues/new?template=remove-me.yml">Remove me from the list</a>
+        <a href="https://github.com/TunSopheak/backend-devs-directory">Source on GitHub</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

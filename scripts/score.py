@@ -5,6 +5,7 @@ import json
 import math
 import time
 import random
+import shutil
 from collections import Counter
 from datetime import date
 from difflib import SequenceMatcher
@@ -14,6 +15,7 @@ from collect import ROOT, run_query
 DATA_FILE = os.path.join(ROOT, "data", "developers.json")
 CACHE_FILE = os.path.join(ROOT, "data", "details_cache.jsonl")
 PUBLIC_FILE = os.path.join(ROOT, "data", "public.json")
+DOCS_FILE = os.path.join(ROOT, "docs", "data", "public.json")
 OPTOUT_FILE = os.path.join(ROOT, "optout.txt")
 CACHE_DAYS = 14
 
@@ -328,6 +330,8 @@ def write_public(people):
     with open(PUBLIC_FILE, "w", encoding="utf-8") as f:
         # one person per line, so the git diff stays readable
         f.write("[\n" + ",\n".join(json.dumps(p, ensure_ascii=False) for p in public) + "\n]\n")
+    os.makedirs(os.path.dirname(DOCS_FILE), exist_ok=True)
+    shutil.copy(PUBLIC_FILE, DOCS_FILE)  # GitHub Pages can only read docs/
     print("public.json:", len(public), "people")
 
 
