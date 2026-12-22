@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# working files with bios and raw GitHub responses, only data/public.json is published
+data/developers.json
+data/details_cache.jsonl*
