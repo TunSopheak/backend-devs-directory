@@ -18,10 +18,10 @@ and activity in the last 90 days.
 | 2 | [pphatdev](https://github.com/pphatdev) |  | Python, PHP, C#, Java | laravel, express, .net | 133.9 |
 | 3 | [srosthai](https://github.com/srosthai) |  | PHP | laravel | 117.4 |
 | 4 | [tangheng05](https://github.com/tangheng05) |  | Python, Rust, Ruby, C# | express, .net | 116.0 |
-| 5 | [aioue](https://github.com/aioue) |  | Python, Kotlin, Ruby, Java | express | 114.5 |
+| 5 | [aioue](https://github.com/aioue) |  | Python, Kotlin, Ruby, Java | express | 115.0 |
 | 6 | [SethyRung](https://github.com/SethyRung) |  | Java, C#, Kotlin |  | 112.4 |
-| 7 | [kechankrisna](https://github.com/kechankrisna) | Siem Reap | PHP, Kotlin, Python | laravel | 111.8 |
-| 8 | [KimangKhenng](https://github.com/KimangKhenng) | Phnom Penh | Python | laravel, express | 109.1 |
+| 7 | [kechankrisna](https://github.com/kechankrisna) | Siem Reap | PHP, Kotlin, Python | laravel | 112.3 |
+| 8 | [KimangKhenng](https://github.com/KimangKhenng) | Phnom Penh | Python | laravel, express | 109.5 |
 | 9 | [sila911](https://github.com/sila911) |  | PHP | laravel | 108.5 |
 | 10 | [chantouchsek](https://github.com/chantouchsek) | Phnom Penh | PHP | laravel | 107.8 |
 
