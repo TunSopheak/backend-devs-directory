@@ -128,6 +128,15 @@ fieldset input:focus-visible + span { outline: 3px solid #4fb583; outline-offset
 #more[hidden] { display: none; }
 #more:hover { background: var(--green-dark); }
 
+/* generated list pages */
+header p a { color: #cfe6d8; }
+.top { width: 100%; margin: 16px 0 20px; border-collapse: collapse; background: var(--card); border: 1px solid var(--line); }
+.top th, .top td { padding: 10px 14px; border-top: 1px solid var(--line); text-align: left; overflow-wrap: anywhere; }
+.top th { background: var(--green-soft); color: var(--green-dark); }
+.top th:first-child, .top td:first-child { width: 48px; color: var(--muted); }
+.top th:last-child, .top td:last-child { width: 80px; text-align: right; font-variant-numeric: tabular-nums; }
+.browse { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 28px; }
+
 footer { margin-top: 40px; padding: 20px 0 28px; border-top: 1px solid var(--line); font-size: .9rem; color: var(--muted); }
 footer p { margin: 0 0 6px; }
 footer a { margin-right: 18px; }

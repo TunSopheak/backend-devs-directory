@@ -45,7 +45,7 @@ jobs:
 
       - name: Commit the new data
         run: |
-          git add data/public.json docs/data/public.json README.md
+          git add data/public.json docs README.md
           if git diff --cached --quiet; then
             echo "nothing changed"
             exit 0

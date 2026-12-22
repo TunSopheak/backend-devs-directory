@@ -1,6 +1,10 @@
 # Backend Devs Directory
 
 Find backend developers by country, ranked by public GitHub activity.
+A directory of backend developers in Cambodia: Java, Spring Boot, PHP, Laravel, Python and more.
+
+អ្នកអភិវឌ្ឍន៍ Backend នៅកម្ពុជា
+
 It starts with Cambodia, more countries will follow.
 
 **[Open the dashboard](https://tunsopheak.github.io/backend-devs-directory/)** to filter by city, language, framework
