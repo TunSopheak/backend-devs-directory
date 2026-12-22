@@ -31,6 +31,10 @@ function fillCities() {
   fillSelect("city", people.filter((p) => !country || p.country === country).map((p) => p.city));
 }
 
+function isRecent(p) {
+  return p.score_parts.recent_day_count > 0;
+}
+
 function filtered() {
   const text = $("search").value.trim().toLowerCase();
   const country = $("country").value;
@@ -38,10 +42,12 @@ function filtered() {
   const language = $("language").value;
   const framework = $("framework").value;
   const sort = $("sort").value;
+  const recent = $("recent").checked;
 
   return people
     .filter((p) =>
       $(p.backend).checked &&
+      (!recent || isRecent(p)) &&
       (!country || p.country === country) &&
       (!city || p.city === city) &&
       (!language || p.backend_languages.includes(language)) &&
@@ -82,6 +88,7 @@ function personRow(p, rank) {
   link.href = "https://github.com/" + encodeURIComponent(p.login);
   sub.append(link, " · " + (p.city === UNKNOWN ? p.country : p.city));
   who.append(sub);
+  if (isRecent(p)) who.append(el("div", "recent", "active recently"));
 
   const tags = el("div", "tags");
   for (const x of p.backend_languages) tags.append(el("span", "", x));

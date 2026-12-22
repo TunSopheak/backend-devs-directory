@@ -3,7 +3,8 @@
 Find backend developers by country, ranked by public GitHub activity.
 It starts with Cambodia, more countries will follow.
 
-**[Open the dashboard](https://tunsopheak.github.io/backend-devs-directory/)** to filter by city, language and framework.
+**[Open the dashboard](https://tunsopheak.github.io/backend-devs-directory/)** to filter by city, language, framework
+and activity in the last 90 days.
 
 ## Top 10 in Cambodia
 

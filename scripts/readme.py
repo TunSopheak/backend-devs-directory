@@ -13,7 +13,8 @@ INTRO = f"""# Backend Devs Directory
 Find backend developers by country, ranked by public GitHub activity.
 It starts with Cambodia, more countries will follow.
 
-**[Open the dashboard]({DASHBOARD})** to filter by city, language and framework.
+**[Open the dashboard]({DASHBOARD})** to filter by city, language, framework
+and activity in the last 90 days.
 """
 
 OUTRO = f"""## How the score works
