@@ -1,0 +1,10 @@
+name: Remove me from the list
+description: Ask to be removed from the directory.
+title: "Remove me from the list"
+body:
+  - type: input
+    id: login
+    attributes:
+      label: GitHub login
+    validations:
+      required: true
